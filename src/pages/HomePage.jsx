@@ -26,7 +26,7 @@ const HomePage = () => {
 
   return (
     <div className="flex flex-col items-center justify-center min-h-screen text-center p-4">
-      <h1 className="text-5xl font-bold text-indigo-400 mb-4">Quiz App</h1>
+      <h1 className="text-5xl font-bold text-indigo-400 mb-4">Prashna?</h1>
       <p className="text-zinc-300 mb-8 max-w-md">
         Test your knowledge! Enter your name, select a difficulty, and start the quiz.
       </p>
